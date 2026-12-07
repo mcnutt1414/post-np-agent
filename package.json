@@ -1,5 +1,5 @@
 {
-  "name": "sovereign-deed-agent",
+  "name": "post-np-agent",
   "version": "1.0.0",
   "description": "Optional, detached zero-custody Personal Security Agent (Granny Guardian) for Sovereign Deed. Provides 24/7 watchtower surveillance, plain-English UX, emergency time-lock freezes, and automated Proactive Share Refresh without ever holding OTP keys.",
   "type": "module",
